@@ -1,0 +1,6 @@
+{
+  "name": "NOVA OS",
+  "description": "Liquid Glass & ColorOS-inspired customizable Android launcher with Control Center, Dynamic Island, custom volume panel, lock screen companion, and Personalization Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

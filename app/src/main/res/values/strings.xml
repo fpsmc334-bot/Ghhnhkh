@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NOVA OS</string>
+    <string name="settings_label">NOVA Settings</string>
+    <string name="notification_listener_label">NOVA OS Dynamic Island &amp; Notifications</string>
+    <string name="wallpaper_desc">NOVA OS Wallpaper</string>
+    <string name="search_apps_hint">Search apps, tools, or web</string>
+    <string name="default_launcher_title">Default Home App</string>
+    <string name="lock_companion_notice">Companion preview — Android\'s secure lock screen stays protected.</string>
+</resources>
